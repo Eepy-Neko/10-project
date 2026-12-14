@@ -1,3 +1,251 @@
+*{
+    box-sizing: border-box;
+}
+
 body{
     font-family: "Figtree", sans-serif;
+    margin: 0;
+}
+
+header{
+    background-color: #009b6c;
+    padding: 10px 5px;
+}
+
+header span{
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #ffd900;
+}
+
+@media only screen and (min-width: 801px){
+    nav{
+        background-color: #0080ca;
+    }
+
+    nav ul{
+        margin: 0;
+        list-style-type: none;
+        display: flex;
+        padding: 2px 10px;
+    }
+
+    nav li{
+        padding: 7px 0px 7px 25px;
+    }
+
+    nav a{
+        text-decoration: none;
+        display: block;
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: #00410e;
+        text-align: center;
+    }
+
+    nav a:hover{
+        color: #00028f;
+    }
+
+    nav li.active a{
+        color: #00028f;
+        border-bottom: 5px solid #00028f;
+    }
+}
+
+@media only screen and (max-width:800px){
+    nav ul{
+        margin: 0;
+        list-style-type: none;
+        padding: 2px 10px;
+    }
+
+    nav li{
+        padding: 7px 0px;
+        background-color: #0080ca;
+        border-radius: 10px;
+        margin-bottom: 10px;
+    }
+
+    nav li.active{
+        background-image: linear-gradient(to bottom, #0080ca, #009b6c);
+    }
+
+    nav a{
+        text-decoration: none;
+        display: block;
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: #00410e;
+        text-align: center;
+    }
+
+    nav a:hover{
+        color: #00028f;
+    }
+
+    nav li.active a{
+        color: #00028f;
+    }
+}
+
+main{
+    padding: 0 10px;
+}
+
+main h1{
+    color: #0004db;
+}
+
+main h2{
+    color: #00771a;
+}
+
+main p{
+    margin: 0;
+    color: #000806;
+}
+
+.hero{
+    width: 100%;
+    height: auto;
+}
+
+figure.home{
+    margin: 0;
+    float: right;
+    width: 35%;
+    height: auto;
+}
+
+figure img{
+    width: 100%;
+    height: auto;
+}
+
+figure figcaption{
+    text-align: center;
+    font-size: .9rem;
+    color: #00410e;
+}
+
+audio{
+    margin: 10px 0;
+}
+
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px 50px;
+}
+
+.gallery figure{
+    margin: 0;
+    padding: 5px;
+    width: 23rem;
+    height: auto;
+    border: 3px solid #ffd900;
+}
+
+.gallery figure:hover{
+    box-shadow: 5px 5px 10px rgba(0,0,0,.2);
+}
+
+iframe{
+    width: 100%;
+    height: 25rem;
+}
+
+.package{
+    width: 50%;
+    height: auto;
+    margin: 0;
+}
+
+main dl{
+    padding-left: 1rem;
+}
+
+main dl dt{
+    color: #006ead;
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+
+main dl dd{
+    color: #000806;
+    margin-bottom: 10px;
+}
+
+main dl dd a{
+    text-decoration: none;
+    color: #00771a;
+}
+
+main dl dd a:hover{
+    color: #00028f;
+    font-weight: 500;
+}
+
+hr{
+    border-top: 5px solid #009b6c;
+    margin-bottom: 2rem;
+}
+
+.questionForm label, .questionForm [type=text], .questionForm [type=tel], .questionForm [type=email], .questionForm textarea, .questionForm select, .questionForm [type=submit]{
+    margin: .5rem;
+    display: block;
+    color: #000806;
+    font-family: "Figtree", sans-serif;
+}
+
+.questionForm [type=text], .questionForm [type=tel], .questionForm [type=email], .questionForm textarea, .questionForm select{
+    background-color: #009b6d38;
+    border: 1px solid #009b6c;
+    border-radius: 5px;
+    width: 225px;
+}
+
+.questionForm fieldset{
+    border: 4px solid #006446;
+    border-radius: 7px;
+    margin-bottom: 15px;
+}
+
+.questionForm fieldset legend{
+    color: #006446;
+}
+
+.questionForm textarea{
+    height: 5rem;
+}
+
+.questionForm [type=submit]{
+    padding: 10px;
+    color: #ffd900;
+    font-size: .9rem;
+    font-weight: 600;
+    background-color: #009b6c;
+    border:2px solid #00410e;
+    border-radius: 7px;
+    margin: 0 0 1rem 1vw;
+}
+
+footer{
+    margin: 0;
+    background-image: linear-gradient(to bottom, #0080ca, #00028f);
+    padding: .5px 0;
+    clear: both;
+}
+
+footer p{
+    text-align: center;
+    color: #009b6c;
+    letter-spacing: .1rem;
+    font-weight: 600;
+}
+
+header, nav, main, footer{
+    max-width: 80rem;
+    margin: 0 auto;
 }

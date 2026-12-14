@@ -32,6 +32,88 @@
 
     <main>
         <h1>Contact Us</h1>
+
+        <p>Do you still have questions? If you do, please fill out the form below:</p>
+        
+        <form method="get" action="thanks.html" class="questionForm">
+            <fieldset>
+                <legend>Contact Information</legend>
+
+                <label>
+                    First Name*<input type="text" name="fname" required>
+                </label>
+
+                <label>
+                    Last Name*<input type="text" name="lname" required>
+                </label>
+
+                <label>
+                    Email<input type="email" name="email">
+                </label>
+
+                <label>
+                    Phone Number<input type="tel" name="phone">
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Question Topic</legend>
+
+                <label>
+                    <input type="radio" name="qtopic" value="location">Locations
+                </label>
+
+                <label>
+                    <input type="radio" name="qtopic" value="package">Our Travel Packages
+                </label>
+
+                <label>
+                    <input type="radio" name="qtopic" value="price">Our Prices
+                </label>
+
+                <label>
+                    <input type="radio" name="qtopic" value="none">None of the above/Other
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Questions</legend>
+
+                <label>If you had a question about a specific location, please select it below
+                    <select name="location">
+                        <option value="none">Please choose</option>
+                        <option value="kyoto">Kyoto, Japan</option>
+                        <option value="tokyo">Tokyo, Japan</option>
+                        <option value="maui">Maui, Hawaii</option>
+                        <option value="paris">Paris, France</option>
+                        <option value="rome">Rome, Italy</option>
+                        <option value="yellowstone">Yellowstone, Wyoming</option>
+                    </select>
+                </label>
+
+                <label>
+                    Question(s)*<textarea name="questions" required></textarea>
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Contact Method</legend>
+
+                <label>
+                    <input type="checkbox" name="method" value="email">Email
+                </label>
+
+                <label>
+                    <input type="checkbox" name="method" value="text">Text Message
+                </label>
+
+                <label>
+                    <input type="checkbox" name="method" value="call">Phone Call
+                </label>
+            </fieldset>
+
+            <input type="submit" value="Send Question">
+        </form>
     </main>
 
     <footer>
